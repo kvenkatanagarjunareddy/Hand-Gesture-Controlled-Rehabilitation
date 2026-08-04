@@ -98,11 +98,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Contact
 
-For any questions or support, please contact:
-- WhatsApp: +91 9032682005
-- GitHub: [@nihith303](https://github.com/nihith303)
 
 ## Live Website DEMO
 
